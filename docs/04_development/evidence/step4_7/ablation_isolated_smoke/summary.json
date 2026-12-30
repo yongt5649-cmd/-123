@@ -1,0 +1,299 @@
+{
+  "generated_at": "2026-12-26T14:52:53.991171+00:00",
+  "paid_calls": 0,
+  "input_versions": {
+    "profiles_version": "planning_profiles_v1",
+    "profiles_sha256": "412995e4dde945513aea08f06a8f7a35b2e271d6687c4fa58afc0965ec2e1e54",
+    "profiles_count": 10,
+    "ablation_config_version": "ablation_v1",
+    "ablation_config_sha256": "d124bff8132e85349842edba0d5e7b22d03a1a8cce3f7bcb9a9af3dac68bdee2",
+    "groups_count": 6
+  },
+  "holdout_seal": {
+    "seal_verified": true,
+    "status": "pending_human_gold_review",
+    "item_count": 30,
+    "used_for_tuning": false,
+    "evaluated": false
+  },
+  "isolated_harness_smoke_12": {
+    "note": "仅验证 A–F 开关、评分器、N/A 口径与日志落盘；使用隔离夹具，严禁当作真实 LLM 评测结论。",
+    "profiles_used": [
+      "P02",
+      "P04"
+    ],
+    "total_smoke_runs": 12,
+    "by_group": {
+      "A": {
+        "fixed_denominator": 10,
+        "executed_count": 2,
+        "not_run_count": 8,
+        "status": "PARTIAL_SMOKE",
+        "prereq_valid_n": 2,
+        "prereq_na_n": 0,
+        "prereq_satisfaction_rate": 0.25,
+        "weak_valid_n": 2,
+        "weak_na_n": 0,
+        "weak_coverage_rate": 0.0,
+        "over_budget_count": 2,
+        "failure_count": 0,
+        "valid_budget_compliant_count": 0,
+        "median_elapsed_ms": 31.5,
+        "total_tokens": null
+      },
+      "B": {
+        "fixed_denominator": 10,
+        "executed_count": 2,
+        "not_run_count": 8,
+        "status": "PARTIAL_SMOKE",
+        "prereq_valid_n": 2,
+        "prereq_na_n": 0,
+        "prereq_satisfaction_rate": 0.25,
+        "weak_valid_n": 2,
+        "weak_na_n": 0,
+        "weak_coverage_rate": 0.0,
+        "over_budget_count": 2,
+        "failure_count": 0,
+        "valid_budget_compliant_count": 0,
+        "median_elapsed_ms": 31.0,
+        "total_tokens": null
+      },
+      "C": {
+        "fixed_denominator": 10,
+        "executed_count": 2,
+        "not_run_count": 8,
+        "status": "PARTIAL_SMOKE",
+        "prereq_valid_n": 2,
+        "prereq_na_n": 0,
+        "prereq_satisfaction_rate": 0.75,
+        "weak_valid_n": 2,
+        "weak_na_n": 0,
+        "weak_coverage_rate": 1.0,
+        "over_budget_count": 2,
+        "failure_count": 0,
+        "valid_budget_compliant_count": 0,
+        "median_elapsed_ms": 31.5,
+        "total_tokens": null
+      },
+      "D": {
+        "fixed_denominator": 10,
+        "executed_count": 2,
+        "not_run_count": 8,
+        "status": "PARTIAL_SMOKE",
+        "prereq_valid_n": 2,
+        "prereq_na_n": 0,
+        "prereq_satisfaction_rate": 0.75,
+        "weak_valid_n": 2,
+        "weak_na_n": 0,
+        "weak_coverage_rate": 1.0,
+        "over_budget_count": 2,
+        "failure_count": 0,
+        "valid_budget_compliant_count": 0,
+        "median_elapsed_ms": 31.0,
+        "total_tokens": null
+      },
+      "E": {
+        "fixed_denominator": 10,
+        "executed_count": 2,
+        "not_run_count": 8,
+        "status": "PARTIAL_SMOKE",
+        "prereq_valid_n": 2,
+        "prereq_na_n": 0,
+        "prereq_satisfaction_rate": 0.0,
+        "weak_valid_n": 2,
+        "weak_na_n": 0,
+        "weak_coverage_rate": 0.0,
+        "over_budget_count": 0,
+        "failure_count": 2,
+        "valid_budget_compliant_count": 0,
+        "median_elapsed_ms": 39.0,
+        "total_tokens": null
+      },
+      "F": {
+        "fixed_denominator": 10,
+        "executed_count": 2,
+        "not_run_count": 8,
+        "status": "PARTIAL_SMOKE",
+        "prereq_valid_n": 2,
+        "prereq_na_n": 0,
+        "prereq_satisfaction_rate": 1.0,
+        "weak_valid_n": 2,
+        "weak_na_n": 0,
+        "weak_coverage_rate": 1.0,
+        "over_budget_count": 0,
+        "failure_count": 0,
+        "valid_budget_compliant_count": 2,
+        "median_elapsed_ms": 32.0,
+        "total_tokens": null
+      }
+    }
+  },
+  "real_paid_planning_60": {
+    "status": "NOT_RUN",
+    "executed": 0,
+    "fixed_denominator": 60,
+    "by_group": {
+      "A": {
+        "fixed_denominator": 10,
+        "executed_count": 0,
+        "not_run_count": 10,
+        "status": "NOT_RUN",
+        "prereq_satisfaction_rate": null,
+        "weak_coverage_rate": null,
+        "over_budget_count": null,
+        "failure_count": null,
+        "valid_budget_compliant_count": null,
+        "median_elapsed_ms": null,
+        "total_tokens": null
+      },
+      "B": {
+        "fixed_denominator": 10,
+        "executed_count": 0,
+        "not_run_count": 10,
+        "status": "NOT_RUN",
+        "prereq_satisfaction_rate": null,
+        "weak_coverage_rate": null,
+        "over_budget_count": null,
+        "failure_count": null,
+        "valid_budget_compliant_count": null,
+        "median_elapsed_ms": null,
+        "total_tokens": null
+      },
+      "C": {
+        "fixed_denominator": 10,
+        "executed_count": 0,
+        "not_run_count": 10,
+        "status": "NOT_RUN",
+        "prereq_satisfaction_rate": null,
+        "weak_coverage_rate": null,
+        "over_budget_count": null,
+        "failure_count": null,
+        "valid_budget_compliant_count": null,
+        "median_elapsed_ms": null,
+        "total_tokens": null
+      },
+      "D": {
+        "fixed_denominator": 10,
+        "executed_count": 0,
+        "not_run_count": 10,
+        "status": "NOT_RUN",
+        "prereq_satisfaction_rate": null,
+        "weak_coverage_rate": null,
+        "over_budget_count": null,
+        "failure_count": null,
+        "valid_budget_compliant_count": null,
+        "median_elapsed_ms": null,
+        "total_tokens": null
+      },
+      "E": {
+        "fixed_denominator": 10,
+        "executed_count": 0,
+        "not_run_count": 10,
+        "status": "NOT_RUN",
+        "prereq_satisfaction_rate": null,
+        "weak_coverage_rate": null,
+        "over_budget_count": null,
+        "failure_count": null,
+        "valid_budget_compliant_count": null,
+        "median_elapsed_ms": null,
+        "total_tokens": null
+      },
+      "F": {
+        "fixed_denominator": 10,
+        "executed_count": 0,
+        "not_run_count": 10,
+        "status": "NOT_RUN",
+        "prereq_satisfaction_rate": null,
+        "weak_coverage_rate": null,
+        "over_budget_count": null,
+        "failure_count": null,
+        "valid_budget_compliant_count": null,
+        "median_elapsed_ms": null,
+        "total_tokens": null
+      }
+    }
+  },
+  "real_paid_knowledge_30": {
+    "fixed_denominator": 30,
+    "executed_count": 0,
+    "not_run_count": 30,
+    "status": "NOT_RUN_PENDING_GOLD_REVIEW_AND_PAID_AUTH",
+    "hit_at_5_rate": null,
+    "answer_accuracy_rate": null,
+    "citation_validity_rate": null,
+    "timeout_or_missing_count": null
+  },
+  "paid_batch_cost_estimate": {
+    "model": "deepseek-flash",
+    "pricing_date": "2026-12-26",
+    "peak_input_usd_per_1m": 0.3,
+    "peak_output_usd_per_1m": 1.2,
+    "planning_60": {
+      "tasks": 60,
+      "est_calls": 150,
+      "est_input_tokens": 338000,
+      "est_output_tokens": 68500,
+      "conservative_peak_usd": 0.1836,
+      "by_group": [
+        {
+          "group": "A",
+          "tasks": 10,
+          "est_calls": 10,
+          "est_input_tokens": 7000,
+          "est_output_tokens": 4000,
+          "conservative_peak_usd": 0.0069
+        },
+        {
+          "group": "B",
+          "tasks": 10,
+          "est_calls": 10,
+          "est_input_tokens": 22000,
+          "est_output_tokens": 5000,
+          "conservative_peak_usd": 0.0126
+        },
+        {
+          "group": "C",
+          "tasks": 10,
+          "est_calls": 10,
+          "est_input_tokens": 25000,
+          "est_output_tokens": 5000,
+          "conservative_peak_usd": 0.0135
+        },
+        {
+          "group": "D",
+          "tasks": 10,
+          "est_calls": 10,
+          "est_input_tokens": 28000,
+          "est_output_tokens": 5000,
+          "conservative_peak_usd": 0.0144
+        },
+        {
+          "group": "E",
+          "tasks": 10,
+          "est_calls": 40,
+          "est_input_tokens": 88000,
+          "est_output_tokens": 18000,
+          "conservative_peak_usd": 0.048
+        },
+        {
+          "group": "F",
+          "tasks": 10,
+          "est_calls": 70,
+          "est_input_tokens": 168000,
+          "est_output_tokens": 31500,
+          "conservative_peak_usd": 0.0882
+        }
+      ]
+    },
+    "knowledge_qa_30": {
+      "questions": 30,
+      "est_calls": 60,
+      "est_input_tokens": 144000,
+      "est_output_tokens": 27000,
+      "conservative_peak_usd": 0.0756,
+      "prerequisite": "须先完成 eval/knowledge_holdout/v1.pending.json 人工逐题金标准核验"
+    },
+    "combined_conservative_peak_usd": 0.2592,
+    "recommended_budget_cap_usd": 0.39
+  }
+}

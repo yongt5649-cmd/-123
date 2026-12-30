@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-12-26T14:41:26.571525+00:00",
+  "isolated": true,
+  "paid_calls": 0,
+  "database": ".tools\\smoke_runs_f06fdf553bba47dda9f38754a703714b.sqlite3",
+  "init": {
+    "schema_version": 1,
+    "tables": 15,
+    "concepts": 42,
+    "published_edges": 0
+  },
+  "restart_interrupted_verified": true,
+  "restart_persistence_verified": true,
+  "entries_count": 7
+}

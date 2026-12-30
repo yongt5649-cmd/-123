@@ -1,0 +1,1549 @@
+{
+  "python": "3.11.18 | packaged by conda-forge | (main, Oct 26 2026, 11:29:07) [MSC v.1944 64 bit (AMD64)]",
+  "sqlite": "3.55.0",
+  "source_hashes_unchanged": true,
+  "database_objects": {
+    "table": [
+      "concept",
+      "edge",
+      "chunk",
+      "tag",
+      "profile",
+      "question",
+      "paper",
+      "attempt",
+      "run",
+      "event",
+      "plan",
+      "progress",
+      "lesson",
+      "citation",
+      "receipt"
+    ],
+    "trigger": [
+      "formal",
+      "immutable"
+    ],
+    "index": [
+      "by_question",
+      "single_active"
+    ],
+    "view": [
+      "mastery"
+    ]
+  },
+  "foreign_key_check": [],
+  "probes": [
+    {
+      "name": "invalid foreign key",
+      "rejected": true,
+      "expected_rejected": true,
+      "matched": true
+    },
+    {
+      "name": "zero minutes",
+      "rejected": true,
+      "expected_rejected": true,
+      "matched": true
+    },
+    {
+      "name": "duplicate edge",
+      "rejected": true,
+      "expected_rejected": true,
+      "matched": true
+    },
+    {
+      "name": "self edge",
+      "rejected": true,
+      "expected_rejected": true,
+      "matched": true
+    },
+    {
+      "name": "invalid relation",
+      "rejected": true,
+      "expected_rejected": true,
+      "matched": true
+    },
+    {
+      "name": "prerequisite cycle accepted by DDL",
+      "rejected": false,
+      "expected_rejected": false,
+      "matched": true
+    },
+    {
+      "name": "unverified answer rejected",
+      "rejected": true,
+      "expected_rejected": true,
+      "matched": true
+    },
+    {
+      "name": "non-member answer accepted by DDL",
+      "rejected": false,
+      "expected_rejected": false,
+      "matched": true
+    },
+    {
+      "name": "duplicate answer",
+      "rejected": true,
+      "expected_rejected": true,
+      "matched": true
+    },
+    {
+      "name": "immutable update",
+      "rejected": true,
+      "expected_rejected": true,
+      "matched": true
+    },
+    {
+      "name": "attempt deletion accepted by DDL",
+      "rejected": false,
+      "expected_rejected": false,
+      "matched": true
+    },
+    {
+      "name": "invalid question JSON accepted by DDL",
+      "rejected": false,
+      "expected_rejected": false,
+      "matched": true
+    },
+    {
+      "name": "invalid run state accepted by DDL",
+      "rejected": false,
+      "expected_rejected": false,
+      "matched": true
+    },
+    {
+      "name": "single active plan",
+      "rejected": true,
+      "expected_rejected": true,
+      "matched": true
+    },
+    {
+      "name": "revision limit",
+      "rejected": true,
+      "expected_rejected": true,
+      "matched": true
+    }
+  ],
+  "all_probe_expectations_matched": true,
+  "graph": {
+    "nodes": 42,
+    "edges": 57,
+    "kinds": {
+      "requires_before": 49,
+      "related": 4,
+      "applied_to": 4
+    },
+    "chapters": {
+      "1": 7,
+      "2": 6,
+      "3": 6,
+      "4": 6,
+      "5": 6,
+      "6": 6,
+      "7": 5
+    },
+    "duplicate_ids": 0,
+    "duplicate_edges": 0,
+    "invalid_endpoints": [],
+    "self_edges": [],
+    "isolated": [],
+    "prerequisite_dag": true,
+    "topological_order": [
+      "K01",
+      "K03",
+      "K05",
+      "K16",
+      "K21",
+      "K25",
+      "K26",
+      "K27",
+      "K02",
+      "K08",
+      "K04",
+      "K06",
+      "K29",
+      "K22",
+      "K28",
+      "K14",
+      "K09",
+      "K11",
+      "K12",
+      "K13",
+      "K32",
+      "K07",
+      "K15",
+      "K20",
+      "K10",
+      "K37",
+      "K31",
+      "K33",
+      "K39",
+      "K17",
+      "K30",
+      "K23",
+      "K34",
+      "K18",
+      "K24",
+      "K35",
+      "K19",
+      "K36",
+      "K38",
+      "K40",
+      "K41",
+      "K42"
+    ],
+    "K30_ancestors": [
+      "K03",
+      "K04",
+      "K05",
+      "K06",
+      "K07",
+      "K29"
+    ],
+    "review_status": "candidate_not_verified"
+  },
+  "api": {
+    "openapi": "3.1.0",
+    "servers": [
+      {
+        "url": "/api/v1"
+      }
+    ],
+    "paths": 12,
+    "operations": [
+      {
+        "method": "PUT",
+        "path": "/profile",
+        "summary": "保存档案",
+        "input": {
+          "type": "object",
+          "properties": {
+            "goal": {
+              "type": "string"
+            },
+            "days": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "minutes": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "goal",
+            "days",
+            "minutes"
+          ],
+          "additionalProperties": false
+        },
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "rev": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "required": [
+                    "rev"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "业务或参数错误",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": {
+                      "type": "string"
+                    },
+                    "message": {
+                      "type": "string"
+                    },
+                    "retryable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "code",
+                    "message",
+                    "retryable"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          }
+        },
+        "parameters": []
+      },
+      {
+        "method": "GET",
+        "path": "/home",
+        "summary": "读取学习进度",
+        "input": {},
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "profile": {
+                      "anyOf": [
+                        {
+                          "type": "object",
+                          "properties": {
+                            "goal": {
+                              "type": "string"
+                            },
+                            "days": {
+                              "type": "integer",
+                              "minimum": 1
+                            },
+                            "minutes": {
+                              "type": "integer",
+                              "minimum": 1
+                            }
+                          },
+                          "required": [
+                            "goal",
+                            "days",
+                            "minutes"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "active_id": {
+                      "type": "string"
+                    },
+                    "completed": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "stats": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "concept": {
+                            "type": "string"
+                          },
+                          "answered": {
+                            "type": "integer"
+                          },
+                          "hits": {
+                            "type": "integer"
+                          },
+                          "last_cause": {
+                            "type": "string"
+                          },
+                          "last_seen": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "concept",
+                          "answered",
+                          "hits",
+                          "last_cause",
+                          "last_seen"
+                        ],
+                        "additionalProperties": false
+                      }
+                    }
+                  },
+                  "required": [
+                    "profile",
+                    "active_id",
+                    "completed",
+                    "stats"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "业务或参数错误",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": {
+                      "type": "string"
+                    },
+                    "message": {
+                      "type": "string"
+                    },
+                    "retryable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "code",
+                    "message",
+                    "retryable"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          }
+        },
+        "parameters": []
+      },
+      {
+        "method": "GET",
+        "path": "/graph",
+        "summary": "知识地图",
+        "input": {},
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "nodes": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "chapter": {
+                            "type": "integer",
+                            "minimum": 1
+                          },
+                          "chunks": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "required": [
+                          "id",
+                          "name",
+                          "chapter",
+                          "chunks"
+                        ],
+                        "additionalProperties": false
+                      }
+                    },
+                    "edges": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "src": {
+                            "type": "string"
+                          },
+                          "dst": {
+                            "type": "string"
+                          },
+                          "kind": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "src",
+                          "dst",
+                          "kind"
+                        ],
+                        "additionalProperties": false
+                      }
+                    }
+                  },
+                  "required": [
+                    "nodes",
+                    "edges"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "业务或参数错误",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": {
+                      "type": "string"
+                    },
+                    "message": {
+                      "type": "string"
+                    },
+                    "retryable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "code",
+                    "message",
+                    "retryable"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          }
+        },
+        "parameters": []
+      },
+      {
+        "method": "POST",
+        "path": "/papers",
+        "summary": "抽题",
+        "input": {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "type": "string",
+              "enum": [
+                "initial",
+                "confirm",
+                "practice",
+                "retest"
+              ]
+            },
+            "concept": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "kind",
+            "concept"
+          ],
+          "additionalProperties": false
+        },
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "prompt": {
+                            "type": "string"
+                          },
+                          "options": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          },
+                          "verified": {
+                            "type": "boolean"
+                          }
+                        },
+                        "required": [
+                          "id",
+                          "prompt",
+                          "options",
+                          "verified"
+                        ],
+                        "additionalProperties": false
+                      }
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "items"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "业务或参数错误",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": {
+                      "type": "string"
+                    },
+                    "message": {
+                      "type": "string"
+                    },
+                    "retryable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "code",
+                    "message",
+                    "retryable"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      },
+      {
+        "method": "POST",
+        "path": "/papers/{id}/answers",
+        "summary": "提交一题",
+        "input": {
+          "type": "object",
+          "properties": {
+            "qid": {
+              "type": "string"
+            },
+            "choice": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "qid",
+            "choice"
+          ],
+          "additionalProperties": false
+        },
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "correct": {
+                      "type": [
+                        "boolean",
+                        "null"
+                      ]
+                    },
+                    "counted": {
+                      "type": "boolean"
+                    },
+                    "key": {
+                      "type": "string"
+                    },
+                    "explanation": {
+                      "type": "string"
+                    },
+                    "concept": {
+                      "type": "string"
+                    },
+                    "next": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "correct",
+                    "counted",
+                    "key",
+                    "explanation",
+                    "concept",
+                    "next"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "业务或参数错误",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": {
+                      "type": "string"
+                    },
+                    "message": {
+                      "type": "string"
+                    },
+                    "retryable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "code",
+                    "message",
+                    "retryable"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      },
+      {
+        "method": "POST",
+        "path": "/runs",
+        "summary": "申请生成",
+        "input": {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "type": "string",
+              "enum": [
+                "plan",
+                "adjust",
+                "lesson",
+                "resume",
+                "basic"
+              ]
+            },
+            "concept": {
+              "type": "string"
+            },
+            "trigger_id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "kind",
+            "concept",
+            "trigger_id"
+          ],
+          "additionalProperties": false
+        },
+        "responses": {
+          "202": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "run_id": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "run_id"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "业务或参数错误",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": {
+                      "type": "string"
+                    },
+                    "message": {
+                      "type": "string"
+                    },
+                    "retryable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "code",
+                    "message",
+                    "retryable"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{id}",
+        "summary": "读取执行记录",
+        "input": {},
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "state": {
+                      "type": "string"
+                    },
+                    "events": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "seq": {
+                            "type": "integer",
+                            "minimum": 1
+                          },
+                          "agent": {
+                            "type": "string"
+                          },
+                          "status": {
+                            "type": "string"
+                          },
+                          "reason": {
+                            "type": "string"
+                          },
+                          "refs": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          },
+                          "ms": {
+                            "type": "integer"
+                          },
+                          "revision": {
+                            "type": "integer"
+                          }
+                        },
+                        "required": [
+                          "seq",
+                          "agent",
+                          "status",
+                          "reason",
+                          "refs",
+                          "ms",
+                          "revision"
+                        ],
+                        "additionalProperties": false
+                      }
+                    },
+                    "result_id": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "state",
+                    "events",
+                    "result_id"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "业务或参数错误",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": {
+                      "type": "string"
+                    },
+                    "message": {
+                      "type": "string"
+                    },
+                    "retryable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "code",
+                    "message",
+                    "retryable"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      },
+      {
+        "method": "GET",
+        "path": "/plans/{id}",
+        "summary": "查看计划与对比",
+        "input": {},
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "current": {
+                      "anyOf": [
+                        {
+                          "type": "object",
+                          "properties": {
+                            "id": {
+                              "type": "string"
+                            },
+                            "status": {
+                              "type": "string"
+                            },
+                            "reason": {
+                              "type": "string"
+                            },
+                            "days": {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "day": {
+                                    "type": "integer",
+                                    "minimum": 1
+                                  },
+                                  "tasks": {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "object",
+                                      "properties": {
+                                        "id": {
+                                          "type": "string"
+                                        },
+                                        "concept": {
+                                          "type": "string"
+                                        },
+                                        "minutes": {
+                                          "type": "integer",
+                                          "minimum": 1
+                                        },
+                                        "criterion": {
+                                          "type": "string"
+                                        }
+                                      },
+                                      "required": [
+                                        "id",
+                                        "concept",
+                                        "minutes",
+                                        "criterion"
+                                      ],
+                                      "additionalProperties": false
+                                    }
+                                  }
+                                },
+                                "required": [
+                                  "day",
+                                  "tasks"
+                                ],
+                                "additionalProperties": false
+                              }
+                            },
+                            "deferred": {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "id": {
+                                    "type": "string"
+                                  },
+                                  "concept": {
+                                    "type": "string"
+                                  },
+                                  "minutes": {
+                                    "type": "integer",
+                                    "minimum": 1
+                                  },
+                                  "criterion": {
+                                    "type": "string"
+                                  }
+                                },
+                                "required": [
+                                  "id",
+                                  "concept",
+                                  "minutes",
+                                  "criterion"
+                                ],
+                                "additionalProperties": false
+                              }
+                            }
+                          },
+                          "required": [
+                            "id",
+                            "status",
+                            "reason",
+                            "days",
+                            "deferred"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "proposal": {
+                      "type": "object",
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "status": {
+                          "type": "string"
+                        },
+                        "reason": {
+                          "type": "string"
+                        },
+                        "days": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "day": {
+                                "type": "integer",
+                                "minimum": 1
+                              },
+                              "tasks": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "properties": {
+                                    "id": {
+                                      "type": "string"
+                                    },
+                                    "concept": {
+                                      "type": "string"
+                                    },
+                                    "minutes": {
+                                      "type": "integer",
+                                      "minimum": 1
+                                    },
+                                    "criterion": {
+                                      "type": "string"
+                                    }
+                                  },
+                                  "required": [
+                                    "id",
+                                    "concept",
+                                    "minutes",
+                                    "criterion"
+                                  ],
+                                  "additionalProperties": false
+                                }
+                              }
+                            },
+                            "required": [
+                              "day",
+                              "tasks"
+                            ],
+                            "additionalProperties": false
+                          }
+                        },
+                        "deferred": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "id": {
+                                "type": "string"
+                              },
+                              "concept": {
+                                "type": "string"
+                              },
+                              "minutes": {
+                                "type": "integer",
+                                "minimum": 1
+                              },
+                              "criterion": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "id",
+                              "concept",
+                              "minutes",
+                              "criterion"
+                            ],
+                            "additionalProperties": false
+                          }
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "status",
+                        "reason",
+                        "days",
+                        "deferred"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [
+                    "current",
+                    "proposal"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "业务或参数错误",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": {
+                      "type": "string"
+                    },
+                    "message": {
+                      "type": "string"
+                    },
+                    "retryable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "code",
+                    "message",
+                    "retryable"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      },
+      {
+        "method": "POST",
+        "path": "/plans/{id}/decision",
+        "summary": "选择版本",
+        "input": {
+          "type": "object",
+          "properties": {
+            "action": {
+              "type": "string",
+              "enum": [
+                "accept",
+                "decline"
+              ]
+            }
+          },
+          "required": [
+            "action"
+          ],
+          "additionalProperties": false
+        },
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "active_id": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "active_id"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "业务或参数错误",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": {
+                      "type": "string"
+                    },
+                    "message": {
+                      "type": "string"
+                    },
+                    "retryable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "code",
+                    "message",
+                    "retryable"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      },
+      {
+        "method": "PUT",
+        "path": "/tasks/{id}/completion",
+        "summary": "标记完成",
+        "input": {
+          "type": "object",
+          "properties": {
+            "done": {
+              "const": true,
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "done"
+          ],
+          "additionalProperties": false
+        },
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "done": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "done"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "业务或参数错误",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": {
+                      "type": "string"
+                    },
+                    "message": {
+                      "type": "string"
+                    },
+                    "retryable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "code",
+                    "message",
+                    "retryable"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      },
+      {
+        "method": "GET",
+        "path": "/lessons/{id}",
+        "summary": "读取讲义",
+        "input": {},
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "concept": {
+                      "type": "string"
+                    },
+                    "sections": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "text": {
+                            "type": "string"
+                          },
+                          "refs": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "required": [
+                          "text",
+                          "refs"
+                        ],
+                        "additionalProperties": false
+                      }
+                    },
+                    "practice": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "required": [
+                    "concept",
+                    "sections",
+                    "practice"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "业务或参数错误",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": {
+                      "type": "string"
+                    },
+                    "message": {
+                      "type": "string"
+                    },
+                    "retryable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "code",
+                    "message",
+                    "retryable"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      },
+      {
+        "method": "GET",
+        "path": "/chunks/{id}",
+        "summary": "查阅原文",
+        "input": {},
+        "responses": {
+          "200": {
+            "description": "成功",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string"
+                    },
+                    "version": {
+                      "type": "string"
+                    },
+                    "locator": {
+                      "type": "string"
+                    },
+                    "body": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "title",
+                    "version",
+                    "locator",
+                    "body"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "业务或参数错误",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": {
+                      "type": "string"
+                    },
+                    "message": {
+                      "type": "string"
+                    },
+                    "retryable": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "code",
+                    "message",
+                    "retryable"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    ],
+    "all_post_idempotency_headers": true
+  }
+}

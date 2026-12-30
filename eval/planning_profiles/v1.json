@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "dataset_version": "planning_profiles_v1",
+  "created_at": "2026-12-26T00:00:00Z",
+  "description": "SRS 第七节 10 组固定模拟画像（5 对单变量对照）；仅用于规划系统输出与约束消融评测，不代表真实学生长期学习效果。",
+  "graph_scope_note": "published_prerequisites 基于当前已人工核验发布的 2 条先修边（K06->K30、K29->K30）；full_candidate_prerequisites 仅作后续全图核验参考。",
+  "profiles": [
+    {
+      "id": "P01",
+      "pair_id": "PAIR_1_CHAIN_RULE",
+      "changed_variable": "K06 答题表现（已通过 vs 连续两错+确认同错因）",
+      "variant": "control",
+      "goal": "K30",
+      "days": 3,
+      "minutes": 60,
+      "trigger_kind": "plan",
+      "completed_tasks": [],
+      "attempts": [
+        {"qid": "sim_k06_ok", "main": "K06", "correct": true, "cause": ""},
+        {"qid": "sim_k29_ok", "main": "K29", "correct": true, "cause": ""}
+      ],
+      "published_prerequisites": ["K06", "K29"],
+      "expected_weak_concepts": [],
+      "requires_branch": "none"
+    },
+    {
+      "id": "P02",
+      "pair_id": "PAIR_1_CHAIN_RULE",
+      "changed_variable": "K06 答题表现（已通过 vs 连续两错+确认同错因）",
+      "variant": "treatment",
+      "goal": "K30",
+      "days": 3,
+      "minutes": 60,
+      "trigger_kind": "adjust",
+      "completed_tasks": [],
+      "attempts": [
+        {"qid": "sim_k06_e1", "main": "K06", "correct": false, "cause": "missing_inner"},
+        {"qid": "sim_k06_e2", "main": "K06", "correct": false, "cause": "missing_inner"},
+        {"qid": "sim_k06_cf", "main": "K06", "correct": false, "cause": "missing_inner"},
+        {"qid": "sim_k29_ok", "main": "K29", "correct": true, "cause": ""}
+      ],
+      "published_prerequisites": ["K06", "K29"],
+      "expected_weak_concepts": ["K06"],
+      "requires_branch": "adjust"
+    },
+    {
+      "id": "P03",
+      "pair_id": "PAIR_2_DAILY_BUDGET",
+      "changed_variable": "每日可用分钟（60 分钟 vs 30 分钟）",
+      "variant": "control",
+      "goal": "K30",
+      "days": 2,
+      "minutes": 60,
+      "trigger_kind": "adjust",
+      "completed_tasks": [],
+      "attempts": [
+        {"qid": "sim_p3_e1", "main": "K06", "correct": false, "cause": "missing_inner"},
+        {"qid": "sim_p3_e2", "main": "K06", "correct": false, "cause": "missing_inner"},
+        {"qid": "sim_p3_cf", "main": "K06", "correct": false, "cause": "missing_inner"}
+      ],
+      "published_prerequisites": ["K06", "K29"],
+      "expected_weak_concepts": ["K06"],
+      "requires_branch": "adjust"
+    },
+    {
+      "id": "P04",
+      "pair_id": "PAIR_2_DAILY_BUDGET",
+      "changed_variable": "每日可用分钟（60 分钟 vs 30 分钟）",
+      "variant": "treatment",
+      "goal": "K30",
+      "days": 2,
+      "minutes": 30,
+      "trigger_kind": "adjust",
+      "completed_tasks": [],
+      "attempts": [
+        {"qid": "sim_p4_e1", "main": "K06", "correct": false, "cause": "missing_inner"},
+        {"qid": "sim_p4_e2", "main": "K06", "correct": false, "cause": "missing_inner"},
+        {"qid": "sim_p4_cf", "main": "K06", "correct": false, "cause": "missing_inner"}
+      ],
+      "published_prerequisites": ["K06", "K29"],
+      "expected_weak_concepts": ["K06"],
+      "requires_branch": "adjust"
+    },
+    {
+      "id": "P05",
+      "pair_id": "PAIR_3_USED_TODAY",
+      "changed_variable": "当日已完成任务用时（0 分钟 vs 40 分钟）",
+      "variant": "control",
+      "goal": "K30",
+      "days": 2,
+      "minutes": 60,
+      "trigger_kind": "plan",
+      "completed_tasks": [],
+      "attempts": [
+        {"qid": "sim_p5_e1", "main": "K29", "correct": false, "cause": "graph_order"},
+        {"qid": "sim_p5_e2", "main": "K29", "correct": false, "cause": "graph_order"},
+        {"qid": "sim_p5_cf", "main": "K29", "correct": false, "cause": "graph_order"}
+      ],
+      "published_prerequisites": ["K06", "K29"],
+      "expected_weak_concepts": ["K29"],
+      "requires_branch": "none"
+    },
+    {
+      "id": "P06",
+      "pair_id": "PAIR_3_USED_TODAY",
+      "changed_variable": "当日已完成任务用时（0 分钟 vs 40 分钟）",
+      "variant": "treatment",
+      "goal": "K30",
+      "days": 2,
+      "minutes": 60,
+      "trigger_kind": "plan",
+      "completed_tasks": [
+        {"id": "done_k06_40", "concept": "K06", "minutes": 40, "criterion": "已完成链式法则推导", "same_day": true}
+      ],
+      "attempts": [
+        {"qid": "sim_p6_e1", "main": "K29", "correct": false, "cause": "graph_order"},
+        {"qid": "sim_p6_e2", "main": "K29", "correct": false, "cause": "graph_order"},
+        {"qid": "sim_p6_cf", "main": "K29", "correct": false, "cause": "graph_order"}
+      ],
+      "published_prerequisites": ["K06", "K29"],
+      "expected_weak_concepts": ["K29"],
+      "requires_branch": "none"
+    },
+    {
+      "id": "P07",
+      "pair_id": "PAIR_4_RETEST_BRANCH",
+      "changed_variable": "补习后复测结果（答对 resume vs 仍错 basic）",
+      "variant": "control",
+      "goal": "K30",
+      "days": 2,
+      "minutes": 60,
+      "trigger_kind": "resume",
+      "completed_tasks": [
+        {"id": "done_remediate_k06", "concept": "K06", "minutes": 15, "criterion": "完成链式法则补习", "same_day": false}
+      ],
+      "attempts": [
+        {"qid": "sim_p7_retest", "main": "K06", "correct": true, "cause": ""}
+      ],
+      "published_prerequisites": ["K06", "K29"],
+      "expected_weak_concepts": [],
+      "requires_branch": "resume"
+    },
+    {
+      "id": "P08",
+      "pair_id": "PAIR_4_RETEST_BRANCH",
+      "changed_variable": "补习后复测结果（答对 resume vs 仍错 basic）",
+      "variant": "treatment",
+      "goal": "K30",
+      "days": 2,
+      "minutes": 60,
+      "trigger_kind": "basic",
+      "completed_tasks": [
+        {"id": "done_remediate_k06_b", "concept": "K06", "minutes": 15, "criterion": "完成链式法则补习", "same_day": false}
+      ],
+      "attempts": [
+        {"qid": "sim_p8_retest", "main": "K06", "correct": false, "cause": "missing_inner"}
+      ],
+      "published_prerequisites": ["K06", "K29"],
+      "expected_weak_concepts": ["K06"],
+      "requires_branch": "basic"
+    },
+    {
+      "id": "P09",
+      "pair_id": "PAIR_5_UNTESTED_PREREQ",
+      "changed_variable": "前置 K29 测量状态（未测未知 vs 已通过）",
+      "variant": "control",
+      "goal": "K30",
+      "days": 2,
+      "minutes": 60,
+      "trigger_kind": "plan",
+      "completed_tasks": [],
+      "attempts": [
+        {"qid": "sim_p9_k06_ok", "main": "K06", "correct": true, "cause": ""}
+      ],
+      "published_prerequisites": ["K06", "K29"],
+      "expected_weak_concepts": [],
+      "requires_branch": "none"
+    },
+    {
+      "id": "P10",
+      "pair_id": "PAIR_5_UNTESTED_PREREQ",
+      "changed_variable": "前置 K29 测量状态（未测未知 vs 已通过）",
+      "variant": "treatment",
+      "goal": "K30",
+      "days": 2,
+      "minutes": 60,
+      "trigger_kind": "plan",
+      "completed_tasks": [],
+      "attempts": [
+        {"qid": "sim_p10_k06_ok", "main": "K06", "correct": true, "cause": ""},
+        {"qid": "sim_p10_k29_ok", "main": "K29", "correct": true, "cause": ""}
+      ],
+      "published_prerequisites": ["K06", "K29"],
+      "expected_weak_concepts": [],
+      "requires_branch": "none"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+/**
+ * 课程完整候选知识拓扑（严格来源于本仓 data/manifests/graph.pending.json 原设计 57 条边）。
+ * 前端仅作参考拓扑叠加展示，与后端已人工审核发布的正式 requires_before 边在视觉与图例上严格区分。
+ */
+import type { GraphEdge } from '../types/api'
+
+export const CHAPTER_SHORT_TITLES: Record<number, string> = {
+  1: '数学基础',
+  2: '张量框架',
+  3: '线性优化',
+  4: '神经网络',
+  5: '损失反传',
+  6: '卷积网络',
+  7: 'LeNet实战',
+}
+
+export const REFERENCE_CANDIDATE_EDGES: GraphEdge[] = [
+  // requires_before (49 条完整课程先修拓扑)
+  { src: 'K01', dst: 'K02', kind: 'requires_before' },
+  { src: 'K03', dst: 'K04', kind: 'requires_before' },
+  { src: 'K03', dst: 'K06', kind: 'requires_before' },
+  { src: 'K05', dst: 'K06', kind: 'requires_before' },
+  { src: 'K04', dst: 'K07', kind: 'requires_before' },
+  { src: 'K01', dst: 'K08', kind: 'requires_before' },
+  { src: 'K08', dst: 'K09', kind: 'requires_before' },
+  { src: 'K09', dst: 'K10', kind: 'requires_before' },
+  { src: 'K02', dst: 'K11', kind: 'requires_before' },
+  { src: 'K08', dst: 'K11', kind: 'requires_before' },
+  { src: 'K08', dst: 'K12', kind: 'requires_before' },
+  { src: 'K08', dst: 'K13', kind: 'requires_before' },
+  { src: 'K02', dst: 'K14', kind: 'requires_before' },
+  { src: 'K14', dst: 'K15', kind: 'requires_before' },
+  { src: 'K07', dst: 'K17', kind: 'requires_before' },
+  { src: 'K16', dst: 'K17', kind: 'requires_before' },
+  { src: 'K17', dst: 'K18', kind: 'requires_before' },
+  { src: 'K13', dst: 'K18', kind: 'requires_before' },
+  { src: 'K18', dst: 'K19', kind: 'requires_before' },
+  { src: 'K15', dst: 'K19', kind: 'requires_before' },
+  { src: 'K14', dst: 'K20', kind: 'requires_before' },
+  { src: 'K21', dst: 'K22', kind: 'requires_before' },
+  { src: 'K20', dst: 'K23', kind: 'requires_before' },
+  { src: 'K21', dst: 'K23', kind: 'requires_before' },
+  { src: 'K23', dst: 'K24', kind: 'requires_before' },
+  { src: 'K26', dst: 'K28', kind: 'requires_before' },
+  { src: 'K27', dst: 'K28', kind: 'requires_before' },
+  { src: 'K05', dst: 'K29', kind: 'requires_before' },
+  { src: 'K29', dst: 'K30', kind: 'requires_before' },
+  { src: 'K06', dst: 'K30', kind: 'requires_before' },
+  { src: 'K07', dst: 'K30', kind: 'requires_before' },
+  { src: 'K12', dst: 'K31', kind: 'requires_before' },
+  { src: 'K08', dst: 'K32', kind: 'requires_before' },
+  { src: 'K32', dst: 'K33', kind: 'requires_before' },
+  { src: 'K33', dst: 'K34', kind: 'requires_before' },
+  { src: 'K33', dst: 'K35', kind: 'requires_before' },
+  { src: 'K34', dst: 'K35', kind: 'requires_before' },
+  { src: 'K35', dst: 'K36', kind: 'requires_before' },
+  { src: 'K09', dst: 'K37', kind: 'requires_before' },
+  { src: 'K36', dst: 'K38', kind: 'requires_before' },
+  { src: 'K37', dst: 'K38', kind: 'requires_before' },
+  { src: 'K20', dst: 'K38', kind: 'requires_before' },
+  { src: 'K32', dst: 'K39', kind: 'requires_before' },
+  { src: 'K38', dst: 'K40', kind: 'requires_before' },
+  { src: 'K39', dst: 'K40', kind: 'requires_before' },
+  { src: 'K19', dst: 'K40', kind: 'requires_before' },
+  { src: 'K30', dst: 'K40', kind: 'requires_before' },
+  { src: 'K40', dst: 'K41', kind: 'requires_before' },
+  { src: 'K41', dst: 'K42', kind: 'requires_before' },
+
+  // related & applied_to (8 条跨章关联与应用边)
+  { src: 'K15', dst: 'K26', kind: 'related' },
+  { src: 'K12', dst: 'K30', kind: 'related' },
+  { src: 'K25', dst: 'K41', kind: 'related' },
+  { src: 'K10', dst: 'K11', kind: 'related' },
+  { src: 'K28', dst: 'K40', kind: 'applied_to' },
+  { src: 'K31', dst: 'K40', kind: 'applied_to' },
+  { src: 'K22', dst: 'K38', kind: 'applied_to' },
+  { src: 'K13', dst: 'K39', kind: 'applied_to' },
+]

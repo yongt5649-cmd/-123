@@ -1,0 +1,91 @@
+{
+  "checked_at": "2026-12-26T06:27:04.953897+00:00",
+  "existing_environments_unchanged": true,
+  "environment_count": 7,
+  "original_files_unchanged": true,
+  "original_attachments_unchanged": true,
+  "database_quick_check": "ok",
+  "counts": {
+    "concept": 42,
+    "edge": 2,
+    "chunk": 19,
+    "tag": 57,
+    "question": 0,
+    "profile": 0,
+    "paper": 0,
+    "attempt": 0,
+    "run": 0,
+    "event": 0,
+    "plan": 0,
+    "progress": 0
+  },
+  "openapi_path_count": 10,
+  "active_index_exists": true,
+  "http": [
+    {
+      "port": 8000,
+      "path": "/home",
+      "status": 200,
+      "node_count": 0,
+      "edge_count": 0,
+      "profile_is_null": true
+    },
+    {
+      "port": 8000,
+      "path": "/graph",
+      "status": 200,
+      "node_count": 42,
+      "edge_count": 2,
+      "profile_is_null": true
+    },
+    {
+      "port": 8000,
+      "path": "/chunks/does_not_exist",
+      "status": 404,
+      "node_count": 0,
+      "edge_count": 0,
+      "profile_is_null": true
+    },
+    {
+      "port": 8000,
+      "path": "/chunks/chunk_186c95cd5c0630ae5aa5db06293d11087a89d2baf108936044bf33e947c45d7a",
+      "status": 200,
+      "locator": "反向传播 / L76-L81"
+    },
+    {
+      "port": 5173,
+      "path": "/home",
+      "status": 200,
+      "node_count": 0,
+      "edge_count": 0,
+      "profile_is_null": true
+    },
+    {
+      "port": 5173,
+      "path": "/graph",
+      "status": 200,
+      "node_count": 42,
+      "edge_count": 2,
+      "profile_is_null": true
+    },
+    {
+      "port": 5173,
+      "path": "/chunks/does_not_exist",
+      "status": 404,
+      "node_count": 0,
+      "edge_count": 0,
+      "profile_is_null": true
+    },
+    {
+      "port": 5173,
+      "path": "/chunks/chunk_186c95cd5c0630ae5aa5db06293d11087a89d2baf108936044bf33e947c45d7a",
+      "status": 200,
+      "locator": "反向传播 / L76-L81"
+    }
+  ],
+  "published_prerequisite_order_K30": [
+    "K06",
+    "K29",
+    "K30"
+  ]
+}

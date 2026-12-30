@@ -1,0 +1,42 @@
+{
+  "/": {
+    "status": 200,
+    "has_title": true
+  },
+  "/diagnosis": {
+    "status": 200,
+    "has_title": true
+  },
+  "/plan": {
+    "status": 200,
+    "has_title": true
+  },
+  "/learn/K30": {
+    "status": 200,
+    "has_title": true
+  },
+  "/src/views/HomeView.vue": {
+    "status": 200,
+    "bytes": 32440
+  },
+  "/src/views/DiagnosisView.vue": {
+    "status": 200,
+    "bytes": 20085
+  },
+  "/src/views/PlanView.vue": {
+    "status": 200,
+    "bytes": 23256
+  },
+  "/src/views/LearnView.vue": {
+    "status": 200,
+    "bytes": 29052
+  },
+  "/src/components/StatePanel.vue": {
+    "status": 200,
+    "bytes": 9949
+  },
+  "/src/api/client.ts": {
+    "status": 200,
+    "bytes": 14373
+  }
+}

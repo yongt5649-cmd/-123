@@ -1,0 +1,30 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	scheduler(scheduler)
+	diagnosis(diagnosis)
+	planner(planner)
+	tutor(tutor)
+	reviewer(reviewer)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> scheduler;
+	diagnosis -.-> __end__;
+	diagnosis -.-> planner;
+	planner -.-> __end__;
+	planner -.-> tutor;
+	reviewer -.-> __end__;
+	reviewer -.-> planner;
+	reviewer -.-> tutor;
+	scheduler -.-> __end__;
+	scheduler -.-> diagnosis;
+	scheduler -.-> tutor;
+	tutor -.-> __end__;
+	tutor -.-> reviewer;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
+

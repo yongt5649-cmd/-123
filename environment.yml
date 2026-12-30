@@ -1,0 +1,9 @@
+# 从项目根执行：conda env create --prefix .conda/deeptutor --file environment.yml
+name: deeptutor
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pip
+# pip 依赖在后端锁文件中独立安装，避免改动已有环境。

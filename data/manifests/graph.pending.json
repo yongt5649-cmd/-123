@@ -1,0 +1,575 @@
+{
+  "schema_version": 1,
+  "edges": [
+    {
+      "src": "K01",
+      "dst": "K02",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K03",
+      "dst": "K04",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K03",
+      "dst": "K06",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K05",
+      "dst": "K06",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K04",
+      "dst": "K07",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K01",
+      "dst": "K08",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K08",
+      "dst": "K09",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K09",
+      "dst": "K10",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K02",
+      "dst": "K11",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K08",
+      "dst": "K11",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K08",
+      "dst": "K12",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K08",
+      "dst": "K13",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K02",
+      "dst": "K14",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K14",
+      "dst": "K15",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K07",
+      "dst": "K17",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K16",
+      "dst": "K17",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K17",
+      "dst": "K18",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K13",
+      "dst": "K18",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K18",
+      "dst": "K19",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K15",
+      "dst": "K19",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K14",
+      "dst": "K20",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K21",
+      "dst": "K22",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K20",
+      "dst": "K23",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K21",
+      "dst": "K23",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K23",
+      "dst": "K24",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K26",
+      "dst": "K28",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K27",
+      "dst": "K28",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K05",
+      "dst": "K29",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K29",
+      "dst": "K30",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K06",
+      "dst": "K30",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K07",
+      "dst": "K30",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K12",
+      "dst": "K31",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K08",
+      "dst": "K32",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K32",
+      "dst": "K33",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K33",
+      "dst": "K34",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K33",
+      "dst": "K35",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K34",
+      "dst": "K35",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K35",
+      "dst": "K36",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K09",
+      "dst": "K37",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K36",
+      "dst": "K38",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K37",
+      "dst": "K38",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K20",
+      "dst": "K38",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K32",
+      "dst": "K39",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K38",
+      "dst": "K40",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K39",
+      "dst": "K40",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K19",
+      "dst": "K40",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K30",
+      "dst": "K40",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K40",
+      "dst": "K41",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K41",
+      "dst": "K42",
+      "kind": "requires_before",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K15",
+      "dst": "K26",
+      "kind": "related",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K12",
+      "dst": "K30",
+      "kind": "related",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K25",
+      "dst": "K41",
+      "kind": "related",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K10",
+      "dst": "K11",
+      "kind": "related",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K28",
+      "dst": "K40",
+      "kind": "applied_to",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K31",
+      "dst": "K40",
+      "kind": "applied_to",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K22",
+      "dst": "K38",
+      "kind": "applied_to",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    },
+    {
+      "src": "K13",
+      "dst": "K39",
+      "kind": "applied_to",
+      "source_id": "UNASSIGNED",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "locator": "待人工补充原文位置",
+      "rationale": "原CSV候选，尚无逐边教学审核证据。",
+      "review": null
+    }
+  ]
+}

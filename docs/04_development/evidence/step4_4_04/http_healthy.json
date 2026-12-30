@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-12-26T14:36:00.268488+00:00",
+  "frontend_http": 200,
+  "browser_automation": "unavailable_host_and_native_pipe",
+  "mode": "healthy",
+  "backend_http": 200,
+  "proxy_http": 200,
+  "health": {
+    "status": "ok",
+    "service": "DeepTutor API",
+    "version": "0.1.0",
+    "checked_at": "2026-12-26T14:36:00.311509Z",
+    "uptime_seconds": 39.453,
+    "checks": {
+      "api": "available",
+      "database": "not_checked",
+      "model": "not_enabled"
+    }
+  },
+  "frontend_assets": {
+    "/@vite/client": 200,
+    "/src/main.ts": 200
+  },
+  "openapi_http": 200,
+  "docs_http": 200,
+  "error_protocol_http": 404
+}

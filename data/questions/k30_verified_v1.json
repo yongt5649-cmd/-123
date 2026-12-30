@@ -1,0 +1,674 @@
+[
+  {
+    "id": "q_k06_01",
+    "main": "K06",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "设复合函数满足 Y = f(X)、Z = g(Y)，利用链式法则计算 Z 关于 X 的导数 ∂Z/∂X 时，正确表达是？",
+      "options": {
+        "A": "prod(∂Z/∂Y, ∂Y/∂X)，按张量维度对应相乘",
+        "B": "∂Z/∂Y + ∂Y/∂X，将两层偏导直接相加",
+        "C": "仅需计算 ∂Z/∂Y，与内层 ∂Y/∂X 无关",
+        "D": "将输入 X 直接替换成输出 Z 后求导"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "混淆链式法则乘法组合与加法法则",
+        "C": "遗漏复合函数内层导数项",
+        "D": "混淆复合函数求导与直接变量替换"
+      },
+      "explanation": "链式法则要求将外层偏导 ∂Z/∂Y 与内层偏导 ∂Y/∂X 通过 prod 运算符（向量/矩阵乘法或高维缩并）相乘。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；对齐教材反向传播链式法则定义。"
+    }
+  },
+  {
+    "id": "q_k06_02",
+    "main": "K06",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "对于标量复合函数 y = (3x + 2)²，应用链式法则求得导数 dy/dx 等于？",
+      "options": {
+        "A": "6(3x + 2)",
+        "B": "2(3x + 2)",
+        "C": "3(3x + 2)²",
+        "D": "2(3x + 2) + 3"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "遗漏复合函数内层导数项",
+        "C": "未对外层幂函数降幂求导",
+        "D": "混淆链式法则乘法组合与加法法则"
+      },
+      "explanation": "令 u = 3x + 2，则 dy/du = 2u、du/dx = 3，由链式法则 dy/dx = 2(3x + 2) × 3 = 6(3x + 2)。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；覆盖一元复合函数链式求导。"
+    }
+  },
+  {
+    "id": "q_k06_03",
+    "main": "K06",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "若标量函数 f(X) 的输入 X 是 n×m 矩阵，则梯度 ∂f/∂X 的形状（维数）是多少？",
+      "options": {
+        "A": "n × m（与输入矩阵 X 形状完全相同）",
+        "B": "m × n（必须转置）",
+        "C": "1 × 1（标量）",
+        "D": "(n + m) × 1"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "混淆梯度形状与矩阵乘法转置规则",
+        "C": "误以为标量输出对应标量梯度",
+        "D": "错误拼接矩阵行列维度"
+      },
+      "explanation": "标量函数关于任意张量 X 的梯度与 X 具有完全相同的形状，每个元素位置对应 f 对该元素的偏导。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；对应教材原版课后练习第1题。"
+    }
+  },
+  {
+    "id": "q_k06_04",
+    "main": "K06",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "已知 o = W⁽²⁾h，其中 W⁽²⁾ ∈ ℝ^{q×h}、h ∈ ℝ^h、o ∈ ℝ^q。由链式法则反传 ∂J/∂h 时，表达式应为？",
+      "options": {
+        "A": "W⁽²⁾ᵀ · (∂J/∂o)",
+        "B": "W⁽²⁾ · (∂J/∂o)",
+        "C": "(∂J/∂o) · hᵀ",
+        "D": "W⁽²⁾ + (∂J/∂o)"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "混淆梯度形状与矩阵乘法转置规则",
+        "C": "混淆对权重求导与对激活值求导",
+        "D": "混淆链式法则乘法组合与加法法则"
+      },
+      "explanation": "W⁽²⁾ᵀ 为 h×q，右乘 q×1 的 ∂J/∂o 恰好得到长度为 h 的梯度向量 ∂J/∂h。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；对应教材 L112-L121 推导。"
+    }
+  },
+  {
+    "id": "q_k06_05",
+    "main": "K06",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "当变量 x 同时通过两条路径 u(x) 和 v(x) 影响最终标量 J = g(u, v) 时，多变量链式法则给出的总导数 dJ/dx 是？",
+      "options": {
+        "A": "(∂J/∂u)(du/dx) + (∂J/∂v)(dv/dx)",
+        "B": "(∂J/∂u)(du/dx) × (∂J/∂v)(dv/dx)",
+        "C": "仅取两条路径中绝对值较大的一条",
+        "D": "(∂J/∂u) + (∂J/∂v)"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "误将多路径累加写成路径相乘",
+        "C": "忽略多分支汇合的梯度叠加原则",
+        "D": "遗漏复合函数内层导数项"
+      },
+      "explanation": "多路径依赖遵循“路径内相乘、路径间相加”的法则，这也是权重同时连接损失项 L 与正则项 s 时梯度相加的依据。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；覆盖多分支链式法则。"
+    }
+  },
+  {
+    "id": "q_k06_06",
+    "main": "K06",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "教材反向传播公式中引入 prod(A, B) 运算符，其核心含义是？",
+      "options": {
+        "A": "在执行必要的转置与交换输入顺序后，对张量偏导进行恰当的乘法缩并",
+        "B": "只允许对一维标量做简单乘法",
+        "C": "对两个张量求逐元素最大值",
+        "D": "将两个张量拼接成更长的向量"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "低估 prod 对矩阵和高维张量的统一抽象",
+        "C": "混淆乘积缩并与最大值池化",
+        "D": "混淆张量乘法与维度拼接"
+      },
+      "explanation": "教材明确指出：prod 运算符指代在执行必要换位与交换输入位置后进行的矩阵乘法或高维张量对应项乘法。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；对应教材 L76-L81。"
+    }
+  },
+  {
+    "id": "q_k06_07",
+    "main": "K06",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "对复合函数 y = exp(2x - 1) 求导，根据链式法则 dy/dx 等于？",
+      "options": {
+        "A": "2 · exp(2x - 1)",
+        "B": "exp(2x - 1)",
+        "C": "(2x - 1) · exp(2x - 1)",
+        "D": "exp(2)"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "遗漏复合函数内层导数项",
+        "C": "错把内层原式当成内层导数",
+        "D": "外层指数函数求导方式错误"
+      },
+      "explanation": "外层 exp(u) 求导仍是 exp(u)，乘以内层 u = 2x - 1 的导数 2，得 2·exp(2x - 1)。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；用于确认与复测题池储备。"
+    }
+  },
+  {
+    "id": "q_k06_08",
+    "main": "K06",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "对于 L₂ 正则项 s = (λ/2)(||W⁽¹⁾||_F² + ||W⁽²⁾||_F²)，关于权重矩阵 W⁽¹⁾ 的偏导 ∂s/∂W⁽¹⁾ 为？",
+      "options": {
+        "A": "λW⁽¹⁾",
+        "B": "2λW⁽¹⁾",
+        "C": "(λ/2)W⁽¹⁾",
+        "D": "λ(W⁽¹⁾ + W⁽²⁾)"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "未将平方求导系数 2 与 1/2 抵消",
+        "C": "忘记对 Frobenius 范数平方项乘以幂次 2",
+        "D": "求偏导时未将无关变量 W⁽²⁾ 视作常数"
+      },
+      "explanation": "Frobenius 范数平方是各元素平方和，对 W⁽¹⁾ 求偏导得 (λ/2)·2W⁽¹⁾ = λW⁽¹⁾，W⁽²⁾ 项导数为 0。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；对应教材 L101-L109。"
+    }
+  },
+  {
+    "id": "q_k29_01",
+    "main": "K29",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "在《前向传播、反向传播和计算图》绘制的计算图中，正方形与圆圈分别代表什么？",
+      "options": {
+        "A": "正方形表示变量（输入/中间值/权重），圆圈表示操作符（运算）",
+        "B": "正方形表示操作符，圆圈表示变量",
+        "C": "正方形表示损失函数，圆圈表示数据集样本",
+        "D": "正方形表示学习率，圆圈表示批量大小"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "颠倒计算图变量与操作符图元约定",
+        "C": "混淆计算图节点语义",
+        "D": "将训练超参数误当成计算图图元"
+      },
+      "explanation": "教材约定：计算图中正方形表示变量，圆圈表示操作符，有向边刻画变量与算子之间的依赖关系。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；对应教材 L56-L65。"
+    }
+  },
+  {
+    "id": "q_k29_02",
+    "main": "K29",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "在单隐藏层 MLP 前向计算图中，隐藏层中间变量 z 与隐藏激活向量 h 的正确计算顺序与依赖是？",
+      "options": {
+        "A": "先算 z = W⁽¹⁾x，再经激活函数算 h = φ(z)",
+        "B": "先算 h = φ(x)，再算 z = W⁽¹⁾h",
+        "C": "先算 o = W⁽²⁾x，再反推 z 和 h",
+        "D": "z 与 h 彼此独立并行计算，无依赖边"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "颠倒线性变换与激活函数的先后顺序",
+        "C": "颠倒前向传播自输入向输出的数据流方向",
+        "D": "忽略 h 对线性中间变量 z 的直接依赖"
+      },
+      "explanation": "前向传播先由输入 x 与权重 W⁽¹⁾ 计算线性中间变量 z = W⁽¹⁾x，再通过激活函数 φ 得到 h = φ(z)。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；对应教材 L15-L32。"
+    }
+  },
+  {
+    "id": "q_k29_03",
+    "main": "K29",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "在带 L₂ 正则化的单隐藏层计算图中，权重参数 W⁽¹⁾ 出发的有向边指向哪两条分支？",
+      "options": {
+        "A": "同时指向“隐藏层线性变换 z”与“L₂ 正则项 s”",
+        "B": "只指向隐藏层线性变换 z，与正则项 s 无关",
+        "C": "只指向正则项 s，不参与前向预测",
+        "D": "直接指向最终标量目标函数 J，不经过任何算子"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "遗漏正则化项 s 对模型权重的依赖分支",
+        "C": "忽略权重在前向特征变换中的核心作用",
+        "D": "忽略中间算子对目标函数的逐层传递"
+      },
+      "explanation": "W⁽¹⁾ 既参与前向计算 z = W⁽¹⁾x → … → L，也进入正则化项 s，因此目标函数 J = L + s 通过两条路径依赖 W⁽¹⁾。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；对应教材前向计算图结构。"
+    }
+  },
+  {
+    "id": "q_k29_04",
+    "main": "K29",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "在教材计算图中，目标函数 J = L + s 位于图的末端，关于 ∂J/∂L 和 ∂J/∂s 的取值是？",
+      "options": {
+        "A": "∂J/∂L = 1 且 ∂J/∂s = 1",
+        "B": "∂J/∂L = λ 且 ∂J/∂s = 1",
+        "C": "∂J/∂L = 0 且 ∂J/∂s = 0",
+        "D": "∂J/∂L = L 且 ∂J/∂s = s"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "误将超参数 λ 乘到数据损失项 L 上",
+        "C": "误以为目标函数对组成项的偏导为 0",
+        "D": "混淆变量本身与加法算子导数 1"
+      },
+      "explanation": "因为 J = L + s 是简单加法节点，所以反向传播第一步立即得到 ∂J/∂L = 1 和 ∂J/∂s = 1。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；对应教材 L83-L90。"
+    }
+  },
+  {
+    "id": "q_k29_05",
+    "main": "K29",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "计算图在神经网络训练中的前向遍历方向与反向遍历方向分别是？",
+      "options": {
+        "A": "前向沿依赖箭头从输入到目标 J；反向逆箭头从目标 J 回到各参数",
+        "B": "前向和反向都从输入层向输出层遍历",
+        "C": "前向从目标 J 走向输入 x；反向从输入 x 走向目标 J",
+        "D": "随机选择节点顺序遍历即可"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "未区分前向求值与反向求导的方向差异",
+        "C": "颠倒前向传播自输入向输出的数据流方向",
+        "D": "忽略计算图有向无环图（DAG）的拓扑依赖顺序"
+      },
+      "explanation": "前向按拓扑序从输入到输出计算并存储中间变量，反向则按严格逆拓扑序从结果回推参数梯度。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；对应教材 L143-L154。"
+    }
+  },
+  {
+    "id": "q_k29_06",
+    "main": "K29",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "在教材单隐藏层模型中，如果给隐藏层新增一个偏置项 b⁽¹⁾（即 z = W⁽¹⁾x + b⁽¹⁾，且 b⁽¹⁾ 不计入正则项），计算图会发生什么变化？",
+      "options": {
+        "A": "新增变量节点 b⁽¹⁾ 仅连向中间变量 z，不连向正则项 s",
+        "B": "b⁽¹⁾ 必须同时连向正则项 s 和输出层 o",
+        "C": "原有节点 W⁽¹⁾ 可以直接从计算图中删除",
+        "D": "计算图会变成有环图，无法进行反向传播"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "遗漏题目“偏置不计入正则项”的条件约束",
+        "C": "混淆偏置项与权重矩阵的作用",
+        "D": "误以为加偏置会引入计算环路"
+      },
+      "explanation": "按题目条件，偏置 b⁽¹⁾ 只在计算 z = W⁽¹⁾x + b⁽¹⁾ 时引入一条输入边，且计算图仍保持 DAG 无环结构。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；对应教材原版课后练习第2题。"
+    }
+  },
+  {
+    "id": "q_k29_07",
+    "main": "K29",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "为什么前向传播计算图必须是“有向无环图（DAG）”？",
+      "options": {
+        "A": "存在明确拓扑顺序，保证每个变量在被使用前都已算出且反向传播能够有限步终止",
+        "B": "因为有环图不能画在二维平面上",
+        "C": "因为 GPU 只支持线性链表结构",
+        "D": "因为无环图不包含乘法节点"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "将数学拓扑约束误解为绘图限制",
+        "C": "计算图支持分支汇合，不限于链表",
+        "D": "DAG 包含任意乘法、激活、损失等算子"
+      },
+      "explanation": "无环性确保计算依赖存在拓扑序（前向可解）与逆拓扑序（反向可有限步归结到所有叶子参数）。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；用于确认与复测储备。"
+    }
+  },
+  {
+    "id": "q_k29_08",
+    "main": "K29",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "在 PyTorch 动态计算图中，当模型执行前向传播时，以下哪种做法会导致计算图被截断、梯度无法传回上游？",
+      "options": {
+        "A": "对中间张量调用 `.detach()` 或转为 NumPy 数组后再继续运算",
+        "B": "使用 `torch.relu()` 激活中间张量",
+        "C": "使用 `@` 进行矩阵乘法",
+        "D": "将两个张量相加 `L + s`"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "torch.relu 是内置可微算子，正常保留计算图",
+        "C": "矩阵乘法正常记录在计算图中",
+        "D": "张量加法正常记录在计算图中"
+      },
+      "explanation": "`.detach()` 或转成 NumPy 会剥离 Autograd 追踪记录（`grad_fn`），切断反向传播路径。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；关联 PyTorch 动态计算图实践。"
+    }
+  },
+  {
+    "id": "q_k30_01",
+    "main": "K30",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "在带 L₂ 正则化的单隐藏层网络中，目标函数 J 关于输出层权重 W⁽²⁾ 的梯度 ∂J/∂W⁽²⁾ 等于？",
+      "options": {
+        "A": "(∂J/∂o) hᵀ + λW⁽²⁾",
+        "B": "(∂J/∂o) xᵀ + λW⁽²⁾",
+        "C": "(∂J/∂o) hᵀ（不含正则项）",
+        "D": "W⁽²⁾ᵀ (∂J/∂o) + λh"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "混淆输出层输入 h 与网络原始输入 x",
+        "C": "遗漏正则化项 s 对权重的梯度贡献 λW⁽²⁾",
+        "D": "混淆对权重求导与对激活值求导"
+      },
+      "explanation": "由多路径链式法则，数据损失分支贡献 (∂J/∂o)hᵀ，正则化分支贡献 λW⁽²⁾，相加即得完整梯度。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；对应教材 L111-L112。"
+    }
+  },
+  {
+    "id": "q_k30_02",
+    "main": "K30",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "在反向传播求中间变量 z 的梯度 ∂J/∂z = (∂J/∂h) ⊙ φ'(z) 时，为什么使用按元素乘法运算符 ⊙？",
+      "options": {
+        "A": "因为激活函数 φ 是按元素独立作用于向量 z 的每个分量的",
+        "B": "因为 ∂J/∂h 与 φ'(z) 长度不同，无法做普通乘法",
+        "C": "因为按元素乘法不需要计算激活函数导数 φ'(z)",
+        "D": "因为向量 z 必须是方阵"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "误判激活导数与梯度向量的维度（两者同属 ℝ^h）",
+        "C": "误以为 ⊙ 可以省去求 φ'(z)",
+        "D": "混淆向量中间变量与方阵权重"
+      },
+      "explanation": "因为 h_i = φ(z_i) 逐元素对应，雅可比矩阵是对角阵，链式法则简化为两个 h 维向量的按元素乘积 ⊙。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；对应教材 L123-L131。"
+    }
+  },
+  {
+    "id": "q_k30_03",
+    "main": "K30",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "为什么训练神经网络通常比单纯执行前向推理（预测）消耗更多的内存 / 显存？",
+      "options": {
+        "A": "反向传播必须保留并复用前向传播产生的中间变量，直到反向传播结束才能释放",
+        "B": "推理阶段不需要加载模型权重参数 W⁽¹⁾ 和 W⁽²⁾",
+        "C": "训练时必须把损失值重复保存 100 份",
+        "D": "推理阶段不计算激活函数 φ"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "误以为推理阶段无需权重参数",
+        "C": "未理解训练显存主要消耗在前向中间激活缓存",
+        "D": "误以为推理跳过激活函数计算"
+      },
+      "explanation": "反向传播为了避免重复计算而复用前向传播存储的中间值（如 z、h），直到反向完成才释放，因此显存开销远高于纯预测。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；对应教材 L156-L162。"
+    }
+  },
+  {
+    "id": "q_k30_04",
+    "main": "K30",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "在教材单隐藏层模型中，最接近输入层的权重 W⁽¹⁾ 的梯度 ∂J/∂W⁽¹⁾ 等于？",
+      "options": {
+        "A": "(∂J/∂z) xᵀ + λW⁽¹⁾",
+        "B": "(∂J/∂h) xᵀ + λW⁽¹⁾",
+        "C": "(∂J/∂z) hᵀ + λW⁽¹⁾",
+        "D": "(∂J/∂z) xᵀ（不含正则项）"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "漏掉了激活函数导数 φ'(z)，误用 ∂J/∂h 替代 ∂J/∂z",
+        "C": "混淆输出层输入 h 与网络原始输入 x",
+        "D": "遗漏正则化项 s 对权重的梯度贡献 λW⁽¹⁾"
+      },
+      "explanation": "因为 z = W⁽¹⁾x，故数据损失路径给出 (∂J/∂z)xᵀ，叠加 L₂ 正则路径 λW⁽¹⁾ 即得 ∂J/∂W⁽¹⁾。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；对应教材 L133-L141。"
+    }
+  },
+  {
+    "id": "q_k30_05",
+    "main": "K30",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "训练深层网络时，为什么调大批量大小（batch size）和增加网络层数更容易触发“内存不足（OOM）”错误？",
+      "options": {
+        "A": "反向传播需保留的前向中间变量总大小近似与“网络层数 × 批量大小”成正比",
+        "B": "模型权重参数数量会随批量大小线性膨胀",
+        "C": "批量大小增大后学习率会自动变成无穷大",
+        "D": "层数增加后链式法则不再成立"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "未理解训练显存主要消耗在前向中间激活缓存",
+        "C": "混淆显存瓶颈与学习率超参数",
+        "D": "对链式法则的深层适用性存在误解"
+      },
+      "explanation": "权重大小与 batch size 无关，但每层每个样本的前向中间激活都要留存至反向结束，因而随层数与批量同步放大。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；对应教材 L156-L162。"
+    }
+  },
+  {
+    "id": "q_k30_06",
+    "main": "K30",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "为什么教材强调在训练神经网络时“前向传播与反向传播是相互依赖的”？",
+      "options": {
+        "A": "前向依赖上次反向更新后的最新参数，反向又依赖本次前向算出的中间变量（如 h、z）",
+        "B": "前向传播和反向传播必须使用完全相同的公式",
+        "C": "反向传播完成后不再需要前向传播",
+        "D": "只需要做一次前向传播就可以反复执行 100 次反向传播"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "未区分前向求值与反向求导的计算形式",
+        "C": "忽略多轮交替迭代训练机制",
+        "D": "忽略参数更新后旧中间变量即失效的事实"
+      },
+      "explanation": "训练循环交替执行前向与反向：前向用最新权重算中间变量与正则项，反向复用这些中间变量算梯度更新权重。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；对应教材 L143-L154。"
+    }
+  },
+  {
+    "id": "q_k30_07",
+    "main": "K30",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "反向传播计算目标函数关于输出层变量 o 的梯度 ∂J/∂o 时，为何结果直接等于 ∂L/∂o？",
+      "options": {
+        "A": "因为 ∂J/∂L = 1，且正则项 s 不依赖输出变量 o",
+        "B": "因为输出层权重 W⁽²⁾ 恒为单位矩阵",
+        "C": "因为正则化超参数 λ 恒为 0",
+        "D": "因为激活函数导数恒等于 1"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "W⁽²⁾ 是可学习参数，非单位矩阵",
+        "C": "即使 λ > 0，s 也只依赖权重而不依赖 o",
+        "D": "输出层线性变量 o 尚未涉及激活导数"
+      },
+      "explanation": "J = L(o, y) + s(W⁽¹⁾, W⁽²⁾)，只有 L 依赖 o 且 ∂J/∂L = 1，因此 ∂J/∂o = 1 · ∂L/∂o = ∂L/∂o。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；对应教材 L92-L101。"
+    }
+  },
+  {
+    "id": "q_k30_08",
+    "main": "K30",
+    "verified": true,
+    "payload": {
+      "schema_version": 1,
+      "prompt": "相比于为每个参数单独从头用数值差分估算导数，反向传播算法最大的计算效率优势是？",
+      "options": {
+        "A": "仅需一次逆序遍历就能同时得到全部参数的精确梯度，复杂度与一次前向同量级",
+        "B": "完全不需要任何乘法运算",
+        "C": "只需要保存最终标量损失，无需保存中间变量",
+        "D": "可以跳过损失函数的计算"
+      },
+      "answer": "A",
+      "causes": {
+        "B": "反向传播包含大量矩阵乘法",
+        "C": "反向传播恰恰需要保留中间变量以复用",
+        "D": "必须先由前向算出损失再反向求导"
+      },
+      "explanation": "反向传播通过动态规划思想共享下游梯度子结果，一次反传即可算出百万参数的全部精确梯度。"
+    },
+    "review": {
+      "reviewer": "project_user_confirmed",
+      "reviewed_at": "2026-12-27T22:32:00+08:00",
+      "source": "d2l_zh_backprop_e6b18cce",
+      "note": "用户于当前会话明确确认导入；用于确认与复测储备。"
+    }
+  }
+]

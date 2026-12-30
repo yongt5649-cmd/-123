@@ -1,0 +1,21 @@
+{
+  "recorded_at": "2026-12-26T06:23:59.072068+00:00",
+  "scope": "one fixed chapter and exactly two prerequisite edges",
+  "response": "已人工核验，同意发布这一节和两条关系",
+  "review_package": "docs/04_development/SOURCE_REVIEW_STEP4_3.md",
+  "approved_sources": [
+    "d2l_zh_backprop"
+  ],
+  "approved_edges": [
+    [
+      "K06",
+      "K30",
+      "requires_before"
+    ],
+    [
+      "K29",
+      "K30",
+      "requires_before"
+    ]
+  ]
+}

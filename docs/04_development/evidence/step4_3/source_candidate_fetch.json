@@ -1,0 +1,19 @@
+{
+  "revision": "e6b18ccea71451a55fcd861d7b96fddf2587b09a",
+  "files": {
+    "chapter_multilayer-perceptrons/backprop.md": {
+      "url": "https://raw.githubusercontent.com/d2l-ai/d2l-zh/e6b18ccea71451a55fcd861d7b96fddf2587b09a/chapter_multilayer-perceptrons/backprop.md",
+      "bytes": 9420,
+      "sha256": "e6b31815c5106ba82553a7656e1cc73aa0a82650aba527714cd2cc490981faa4",
+      "local_path": "data/raw/d2l_backprop/e6b18ccea71451a55fcd861d7b96fddf2587b09a/backprop.md"
+    },
+    "LICENSE": {
+      "url": "https://raw.githubusercontent.com/d2l-ai/d2l-zh/e6b18ccea71451a55fcd861d7b96fddf2587b09a/LICENSE",
+      "bytes": 11357,
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "local_path": "data/raw/d2l_backprop/e6b18ccea71451a55fcd861d7b96fddf2587b09a/LICENSE"
+    }
+  },
+  "human_review": "pending",
+  "production_enabled": false
+}

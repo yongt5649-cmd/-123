@@ -1,0 +1,21 @@
+{
+  "quick_check": "ok",
+  "user_version": 1,
+  "counts": {
+    "concept": 42,
+    "edge": 2,
+    "chunk": 19,
+    "tag": 57,
+    "profile": 0,
+    "question": 0,
+    "paper": 0,
+    "attempt": 0,
+    "run": 0,
+    "event": 0,
+    "plan": 0,
+    "progress": 0,
+    "lesson": 0,
+    "citation": 0,
+    "receipt": 0
+  }
+}

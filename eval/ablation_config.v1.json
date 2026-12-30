@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "config_version": "ablation_v1",
+  "created_at": "2026-12-26T00:00:00Z",
+  "uniform_postprocessing": false,
+  "model_baseline": {
+    "provider": "DeepSeek",
+    "model": "deepseek-flash",
+    "thinking": "disabled",
+    "pricing_checked_date": "2026-12-26",
+    "peak_input_usd_per_1m": 0.30,
+    "peak_output_usd_per_1m": 1.20,
+    "note": "官方价格来源 https://api-docs.deepseek.com/quick_start/pricing/，低谷时段更低，最终以真实 usage 与账单为准。"
+  },
+  "groups": [
+    {
+      "id": "A",
+      "name": "基础模型（目标+预算）",
+      "rag": false,
+      "kg": false,
+      "profile_evidence": false,
+      "multi_agent_review": false,
+      "allow_revision": false,
+      "est_calls_per_task": 1,
+      "est_input_tokens_per_call": 700,
+      "est_output_tokens_per_call": 400
+    },
+    {
+      "id": "B",
+      "name": "A + 课程资料检索（RAG）",
+      "rag": true,
+      "kg": false,
+      "profile_evidence": false,
+      "multi_agent_review": false,
+      "allow_revision": false,
+      "est_calls_per_task": 1,
+      "est_input_tokens_per_call": 2200,
+      "est_output_tokens_per_call": 500
+    },
+    {
+      "id": "C",
+      "name": "B + 人工核验知识依赖图（KG）",
+      "rag": true,
+      "kg": true,
+      "profile_evidence": false,
+      "multi_agent_review": false,
+      "allow_revision": false,
+      "est_calls_per_task": 1,
+      "est_input_tokens_per_call": 2500,
+      "est_output_tokens_per_call": 500
+    },
+    {
+      "id": "D",
+      "name": "C + 学习画像证据",
+      "rag": true,
+      "kg": true,
+      "profile_evidence": true,
+      "multi_agent_review": false,
+      "allow_revision": false,
+      "est_calls_per_task": 1,
+      "est_input_tokens_per_call": 2800,
+      "est_output_tokens_per_call": 500
+    },
+    {
+      "id": "E",
+      "name": "D + 五智能体分工与评审（不返工）",
+      "rag": true,
+      "kg": true,
+      "profile_evidence": true,
+      "multi_agent_review": true,
+      "allow_revision": false,
+      "est_calls_per_task": 4,
+      "est_input_tokens_per_call": 2200,
+      "est_output_tokens_per_call": 450
+    },
+    {
+      "id": "F",
+      "name": "完整系统（允许按评审修订 1 次）",
+      "rag": true,
+      "kg": true,
+      "profile_evidence": true,
+      "multi_agent_review": true,
+      "allow_revision": true,
+      "est_calls_per_task": 7,
+      "est_input_tokens_per_call": 2400,
+      "est_output_tokens_per_call": 450
+    }
+  ],
+  "knowledge_qa_30": {
+    "dataset": "eval/knowledge_holdout/v1.pending.json",
+    "status": "pending_human_gold_review",
+    "total_questions": 30,
+    "est_calls_per_question": 2,
+    "est_input_tokens_per_call": 2400,
+    "est_output_tokens_per_call": 450
+  }
+}

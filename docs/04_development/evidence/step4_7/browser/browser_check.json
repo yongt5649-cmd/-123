@@ -1,0 +1,74 @@
+[
+  {
+    "route": "/",
+    "viewport": "1366x768",
+    "screenshot": "docs/04_development/evidence/step4_7/browser/home_1366x768.png",
+    "png_bytes": 84815,
+    "expected_text": "学习服务已连接",
+    "matched": true,
+    "has_error_banner": false
+  },
+  {
+    "route": "/diagnosis",
+    "viewport": "1366x768",
+    "screenshot": "docs/04_development/evidence/step4_7/browser/diagnosis_1366x768.png",
+    "png_bytes": 83657,
+    "expected_text": "能力诊断",
+    "matched": true,
+    "has_error_banner": false
+  },
+  {
+    "route": "/plan",
+    "viewport": "1366x768",
+    "screenshot": "docs/04_development/evidence/step4_7/browser/plan_1366x768.png",
+    "png_bytes": 74502,
+    "expected_text": "知识地图",
+    "matched": true,
+    "has_error_banner": false
+  },
+  {
+    "route": "/learn/K30",
+    "viewport": "1366x768",
+    "screenshot": "docs/04_development/evidence/step4_7/browser/learn_k30_1366x768.png",
+    "png_bytes": 79273,
+    "expected_text": "动手学深度学习",
+    "matched": true,
+    "has_error_banner": false
+  },
+  {
+    "route": "/",
+    "viewport": "1920x1080",
+    "screenshot": "docs/04_development/evidence/step4_7/browser/home_1920x1080.png",
+    "png_bytes": 105382,
+    "expected_text": "学习服务已连接",
+    "matched": true,
+    "has_error_banner": false
+  },
+  {
+    "route": "/diagnosis",
+    "viewport": "1920x1080",
+    "screenshot": "docs/04_development/evidence/step4_7/browser/diagnosis_1920x1080.png",
+    "png_bytes": 87607,
+    "expected_text": "能力诊断",
+    "matched": true,
+    "has_error_banner": false
+  },
+  {
+    "route": "/plan",
+    "viewport": "1920x1080",
+    "screenshot": "docs/04_development/evidence/step4_7/browser/plan_1920x1080.png",
+    "png_bytes": 118839,
+    "expected_text": "知识地图",
+    "matched": true,
+    "has_error_banner": false
+  },
+  {
+    "route": "/learn/K30",
+    "viewport": "1920x1080",
+    "screenshot": "docs/04_development/evidence/step4_7/browser/learn_k30_1920x1080.png",
+    "png_bytes": 91989,
+    "expected_text": "动手学深度学习",
+    "matched": true,
+    "has_error_banner": false
+  }
+]

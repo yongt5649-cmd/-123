@@ -1,0 +1,17 @@
+{
+  "sealed_at": "2026-12-26T06:25:56.684775+00:00",
+  "status": "pending_human_gold_review",
+  "item_count": 30,
+  "evaluated": false,
+  "used_for_tuning": false,
+  "files": {
+    "eval/knowledge_holdout/v1.pending.json": "9cc8eee49be6f4bc81752e83687a741e9d09a3deebb299c5210a3172d0804503",
+    "backend/app/rag/chunking.py": "32866bdbdfaabaa5f8edac9ea4e2277fef5a4331f557ef933cc9ef534fa344dc",
+    "backend/app/rag/sources.py": "6fe9b7399b5d3ca546e64d0131381c5a2521382426c1ba89c83ab357b27a8272",
+    "backend/app/rag/embedding.py": "066c135b54744a58081484693165c75808e62d8940156f210272927622ab3fc1",
+    "backend/app/rag/ranking.py": "34e75fb36149bd28a05f2b47230a0a9d86a3400224658f593013aaa92ab09882",
+    "backend/app/rag/vector.py": "51b7d5f098e063d5d9fc5ddd51b57af594170d54c9fe1645a314cafbed483cc2",
+    "backend/app/rag/index.py": "6578d511e084e4da760727188ce4772c594b6f69e2775b3f5a6a639b3093ffaf",
+    "backend/app/rag/retrieval.py": "b387d68fc29f4afc02ece5655953fca8ddaa3607fe0aa68e2e865ee2a7750f37"
+  }
+}

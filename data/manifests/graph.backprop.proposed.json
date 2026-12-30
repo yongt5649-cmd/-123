@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "edges": [
+    {
+      "src": "K06", "dst": "K30", "kind": "requires_before",
+      "source_id": "d2l_zh_backprop",
+      "source_sha256": "e6b31815c5106ba82553a7656e1cc73aa0a82650aba527714cd2cc490981faa4",
+      "locator": "backprop.md / 反向传播 / L67-L88",
+      "rationale": "候选解释：原文以链式规则定义和推导反向传播；建议链式法则先于反向传播。需人工确认严格先修方向。",
+      "review": null
+    },
+    {
+      "src": "K29", "dst": "K30", "kind": "requires_before",
+      "source_id": "d2l_zh_backprop",
+      "source_sha256": "e6b31815c5106ba82553a7656e1cc73aa0a82650aba527714cd2cc490981faa4",
+      "locator": "backprop.md / 前向传播计算图 / L56-L64；反向传播 / L83-L88",
+      "rationale": "候选解释：原文通过计算图中的依赖关系及反向遍历推导参数梯度；建议计算图先于反向传播。需人工确认严格先修方向。",
+      "review": null
+    }
+  ]
+}

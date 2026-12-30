@@ -1,0 +1,727 @@
+{
+  "checked_at": "2026-12-26T14:38:21.494950+00:00",
+  "isolated": true,
+  "data_mode": "synthetic_unverified_practice_only",
+  "database": ".tools\\smoke_business_1e8e210c33c748f0a42b0bff0e037a64.sqlite3",
+  "init": {
+    "schema_version": 1,
+    "tables": 15,
+    "concepts": 42,
+    "published_edges": 0
+  },
+  "restart_verified": true,
+  "entries": [
+    {
+      "method": "GET",
+      "path": "/home",
+      "status": 200,
+      "response": {
+        "profile": null,
+        "active_id": "",
+        "completed": [],
+        "stats": [
+          {
+            "concept": "K01",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K02",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K03",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K04",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K05",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K06",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K07",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K08",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K09",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K10",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K11",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K12",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K13",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K14",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K15",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K16",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K17",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K18",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K19",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K20",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K21",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K22",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K23",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K24",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K25",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K26",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K27",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K28",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K29",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K30",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K31",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K32",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K33",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K34",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K35",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K36",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K37",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K38",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K39",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K40",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K41",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K42",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          }
+        ]
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/profile",
+      "status": 422,
+      "response": {
+        "code": "VALIDATION_ERROR",
+        "message": "请求参数不符合接口要求。",
+        "retryable": false
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/profile",
+      "status": 200,
+      "response": {
+        "rev": 1
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/papers",
+      "status": 200,
+      "response": {
+        "id": "paper_8ff0d13b9a6341de96513d9486a6f2dc",
+        "items": [
+          {
+            "id": "smoke_unverified",
+            "prompt": "隔离冒烟练习：y=(2x+1)^2，求dy/dx。",
+            "options": [
+              "A. 2(2x+1)",
+              "B. 4(2x+1)"
+            ],
+            "verified": false
+          }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/papers/paper_8ff0d13b9a6341de96513d9486a6f2dc/answers",
+      "status": 200,
+      "response": {
+        "correct": false,
+        "counted": false,
+        "key": "B",
+        "explanation": "外层导数2(2x+1)乘内层导数2。本题未人工核验，不计正式成绩。",
+        "concept": "K06",
+        "next": "practice_only"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/papers/paper_8ff0d13b9a6341de96513d9486a6f2dc/answers",
+      "status": 200,
+      "response": {
+        "correct": false,
+        "counted": false,
+        "key": "B",
+        "explanation": "外层导数2(2x+1)乘内层导数2。本题未人工核验，不计正式成绩。",
+        "concept": "K06",
+        "next": "practice_only"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/papers/paper_8ff0d13b9a6341de96513d9486a6f2dc/answers",
+      "status": 409,
+      "response": {
+        "code": "ANSWER_IMMUTABLE",
+        "message": "本题已提交或跳过，重练请使用新试卷。",
+        "retryable": false
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/papers",
+      "status": 409,
+      "response": {
+        "code": "QUESTION_BANK_INSUFFICIENT",
+        "message": "当前范围有0道可用题，需15道；请补充核验题或选择普通练习。",
+        "retryable": false
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/home",
+      "status": 200,
+      "response": {
+        "profile": {
+          "goal": "K30",
+          "days": 1,
+          "minutes": 60
+        },
+        "active_id": "",
+        "completed": [],
+        "stats": [
+          {
+            "concept": "K01",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K02",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K03",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K04",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K05",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K06",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K07",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K08",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K09",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K10",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K11",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K12",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K13",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K14",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K15",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K16",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K17",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K18",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K19",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K20",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K21",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K22",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K23",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K24",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K25",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K26",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K27",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K28",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K29",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K30",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K31",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K32",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K33",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K34",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K35",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K36",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K37",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K38",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K39",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K40",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K41",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          },
+          {
+            "concept": "K42",
+            "answered": 0,
+            "hits": 0,
+            "last_cause": "",
+            "last_seen": ""
+          }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/papers/paper_8ff0d13b9a6341de96513d9486a6f2dc/answers",
+      "status": 200,
+      "response": {
+        "correct": false,
+        "counted": false,
+        "key": "B",
+        "explanation": "外层导数2(2x+1)乘内层导数2。本题未人工核验，不计正式成绩。",
+        "concept": "K06",
+        "next": "practice_only"
+      }
+    }
+  ]
+}

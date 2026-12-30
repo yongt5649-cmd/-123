@@ -1,0 +1,28 @@
+[
+  {
+    "schema_version": 1,
+    "id": "d2l_zh_backprop",
+    "title": "动手学深度学习：前向传播、反向传播和计算图",
+    "authors": [
+      "Aston Zhang",
+      "Zachary C. Lipton",
+      "Mu Li",
+      "Alexander J. Smola",
+      "D2L中文社区贡献者"
+    ],
+    "url": "https://raw.githubusercontent.com/d2l-ai/d2l-zh/e6b18ccea71451a55fcd861d7b96fddf2587b09a/chapter_multilayer-perceptrons/backprop.md",
+    "version": "e6b18ccea71451a55fcd861d7b96fddf2587b09a",
+    "local_path": "data/raw/d2l_backprop/e6b18ccea71451a55fcd861d7b96fddf2587b09a/backprop.md",
+    "sha256": "e6b31815c5106ba82553a7656e1cc73aa0a82650aba527714cd2cc490981faa4",
+    "license_note": "仓库LICENSE为Apache-2.0；文字许可适用范围与署名要求待人工复核；保持原文，分块仅改变组织方式。",
+    "license_url": "https://raw.githubusercontent.com/d2l-ai/d2l-zh/e6b18ccea71451a55fcd861d7b96fddf2587b09a/LICENSE",
+    "license_path": "data/raw/d2l_backprop/e6b18ccea71451a55fcd861d7b96fddf2587b09a/LICENSE",
+    "license_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "concepts": [
+      "K06",
+      "K29",
+      "K30"
+    ],
+    "review": null
+  }
+]

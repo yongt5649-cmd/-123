@@ -1,0 +1,27 @@
+[
+  {
+    "path": "文档\\DeepTutor_学习网站交互原型_V1.0.pdf",
+    "bytes": 607804,
+    "sha256": "a675199a1b47049ea523660fc8b8275bdf1bea9e699d6832e7d9be09c6638553"
+  },
+  {
+    "path": "文档\\DeepTutor_系统概要与详细设计说明书_V1.0.docx",
+    "bytes": 283405,
+    "sha256": "e3f2968d30030c394de55b5f25b93c579aaa7b7d1d9dae17a804f9336cf9d510"
+  },
+  {
+    "path": "文档\\DeepTutor_系统设计附件_V1.0.zip",
+    "bytes": 6657,
+    "sha256": "c1123e10c662d31ce0ceda18f737fd916065ab218aadba3667ed84fd864437f6"
+  },
+  {
+    "path": "文档\\DeepTutor_需求规格说明书_SRS_V1.0.docx",
+    "bytes": 229573,
+    "sha256": "7b65d68402aba28dbc6c7d5595e65e1c6a86c4682bf80e132624849c96b06d3c"
+  },
+  {
+    "path": "文档\\DeepTutor_项目立项决定书_V1.0.docx",
+    "bytes": 42944,
+    "sha256": "3f21db3adf477c7a3762e07bfb56634d7df2054e547774b071265391fb68632d"
+  }
+]
